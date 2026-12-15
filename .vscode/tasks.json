@@ -1,0 +1,10 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "RV: test all", "type": "shell", "command": "python rv.py", "group": "test", "problemMatcher": [] },
+    { "label": "RV: next step", "type": "shell", "command": "python rv.py -n", "problemMatcher": [] },
+    { "label": "RV: watch", "type": "shell", "command": "python rv.py -w", "isBackground": true, "problemMatcher": [] },
+    { "label": "RV: test current file's module", "type": "shell", "command": "python rv.py ${fileBasenameNoExtension}", "group": { "kind": "test", "isDefault": true }, "problemMatcher": [] },
+    { "label": "RV: doctor", "type": "shell", "command": "python rv.py --doctor", "problemMatcher": [] }
+  ]
+}
