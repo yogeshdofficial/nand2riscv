@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""nand-to-riscv: build a RISC-V CPU from one NAND gate, one tested component at a time.
+"""nand2riscv: build a RISC-V CPU from one NAND gate, one tested component at a time.
 
   python rv.py                 test everything, show progress, end with the NEXT STEP
   python rv.py -n              only tell me what to do next (creates the file if it is missing)
@@ -819,7 +819,7 @@ def run_all(a, tests, all_tests, sol):
     W = width()
     sep = S["sep"]
     what = "solutions/" if a.solutions else "your rtl/"
-    print(f"\n {c('star', S['star'])} {c('b', 'nand-to-riscv')}  {c('dim', 'build a RISC-V CPU from one NAND gate')}")
+    print(f"\n {c('star', S['star'])} {c('b', 'nand2riscv')}  {c('dim', 'build a RISC-V CPU from one NAND gate')}")
     print("   " + c("dim", f"{a.sim} {sep} {a.jobs} jobs {sep} {len(tests)} components {sep} testing {what}") + "\n")
 
     stop, lock, done, running, finished = threading.Event(), threading.Lock(), [0], [], threading.Event()

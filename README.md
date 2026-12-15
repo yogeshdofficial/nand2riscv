@@ -1,4 +1,4 @@
-# nand-to-riscv
+# nand2riscv
 
 Build a **RISC-V (RV32IM) CPU starting from a single NAND gate**, one small, tested component at a time,
 in the order of *Digital Design and Computer Architecture: RISC-V Edition*. 79 components: gates, muxes, latches,
